@@ -1,14 +1,3 @@
-"""Write the product photo prompt formula entry to /output/entry.txt.
-
-Rebuild after round 2 (rank 2647 of 6369): every photographic decision is
-its own pre-filled bracket slot -- product, angle, background, lighting,
-lens and style -- so a seller changes only [PRODUCT]. Defaults now match
-marketplace spec: product fills 85% of a square sRGB frame on an
-RGB(255,255,255) sweep+surface, 5500K reflection-diffused lighting,
-100mm f/8. The filled example resolves the same slots on a matte black
-steel bottle. 96 words, under the 120 limit.
-"""
-
 import os
 
 OUTPUT_PATH = "/output/entry.txt"
